@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Christmas ideas</title>
+<meta name="description" content="A live globe and a card. Drafts for review.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1026">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gabsferreira.github.io/christmas-ideas/">
+<meta property="og:title" content="Two Christmas ideas">
+<meta property="og:description" content="A live globe and a card. Drafts for review.">
+<meta property="og:image" content="https://gabsferreira.github.io/christmas-ideas/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The two Christmas ideas side by side: the globe and the card.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#0d1026;--panel:#1a1f42;--key:#272d59;--ink:#fff;--body:#dfe2f3;--soft:#bcc2de;--accent:#c0b3ff;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 Inter,system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,p{margin:0;padding:0}
+a{color:inherit;text-underline-offset:.28em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.page{width:min(1020px,100% - 96px);margin-inline:auto;padding:36px 0 96px}
+.logo{display:block;height:22px;width:auto}
+h1{margin-top:28px;font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.035em;font-weight:700}
+.sub{margin-top:12px;color:var(--soft)}
+article{display:grid;grid-template:"media head" auto "media text" auto "media acts" 1fr/minmax(0,372px) minmax(0,1fr);column-gap:64px;margin-top:56px;scroll-margin-top:24px}
+article+article{margin-top:104px}
+.head{grid-area:head}
+h2{font-size:1.9rem;line-height:1.15;letter-spacing:-.025em;font-weight:700}
+.when{margin-top:6px;color:var(--accent);font-weight:500}
+.text{grid-area:text;margin-top:20px;max-width:34em;color:var(--body)}
+.text p{text-wrap:pretty}
+.text p+p{margin-top:14px}
+.media{grid-area:media;align-self:start;background:var(--panel);border-radius:16px;overflow:hidden}
+.media video,.media img{display:block;width:100%;height:auto}
+.media video{aspect-ratio:9/16;object-fit:cover}
+.media:has(a:focus-visible){outline:3px solid var(--accent);outline-offset:3px}
+.more{grid-area:acts;margin-top:22px;max-width:36em}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;font-weight:600}
+.acts a{display:inline-flex;align-items:center;min-height:46px}
+.acts .go{padding:0 18px;border-radius:11px;background:var(--ink);color:var(--bg);text-decoration:none}
+.acts .go:hover{background:var(--accent)}
+details{margin-top:8px}
+summary{display:inline-flex;align-items:center;gap:9px;min-height:46px;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent currentColor}
+details[open] summary::before{transform:rotate(90deg)}
+summary:hover{text-decoration:underline;text-underline-offset:.28em}
+.post{margin-top:8px;padding:12px 18px 18px;border-radius:12px;background:var(--panel)}
+.post div{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}
+.post h3{margin:0;font-size:.92rem;line-height:1.35;font-weight:600;color:var(--accent)}
+.post button{flex:none;min-height:38px;padding:0 13px;margin-right:-8px;border:0;border-radius:8px;background:var(--key);color:var(--ink);font:600 .86rem/1 Inter,system-ui,sans-serif;cursor:pointer}
+.post button:hover{background:#38407a}
+.post p{white-space:pre-line;font-size:1rem}
+@media (max-width:860px){article{grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:36px}}
+@media (max-width:680px){
+  body{font-size:17px}
+  .page{width:calc(100% - 40px);padding:24px 0 64px}
+  article{grid-template:"head" "text" "media" "acts"/minmax(0,1fr);margin-top:44px}
+  article+article{margin-top:72px}
+  h2{font-size:1.65rem}
+  .text{margin-top:14px}
+  .media{margin-top:22px}
+  .more{margin-top:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <img class="logo" src="logo.svg" alt="SearchApi" width="132" height="22">
+  <h1>Two Christmas ideas</h1>
+  <p class="sub">Drafts for review. Times are in Brazil (UTC−3).</p>
+</header>
+<main>
+
+<article id="globe">
+  <div class="head"><h2>1. The globe</h2><p class="when">Dec 24, on LinkedIn and X</p></div>
+  <div class="text"><p>When midnight reaches a country, people there start googling Christmas. The globe shows it country by country, with the words they typed.</p><p>It updates by itself. Every 30 minutes a script asks our Google Trends API about the countries that just passed midnight and adds them to the page, until December 25 around 9:40 AM. It covers 125 countries and territories.</p><p>On December 23, a word for Christmas took off within an hour of local midnight in 75 of them. Google's own Christmas doodle may be part of the reason, since clicking it runs the same search. The post says so.</p><p>The video shows that night in about a minute.</p></div>
+  <div class="media"><video controls playsinline preload="none" poster="posters/globe.jpg" src="media/globe.mp4" aria-label="A dark purple globe turns as midnight moves west. Santa&#x27;s sleigh flies along the midnight line, and the word for Christmas that took off in each country pops up: christmas 2026 in New Zealand, क्रिसमस in India, weihnachten in Germany, navidad in Argentina, noël in Canada. It ends with &quot;One night, 75 places, 21 spellings&quot;."></video></div>
+  <div class="more">
+    <p class="acts"><a class="go" href="https://gabsferreira.github.io/when-christmas-arrives/" target="_blank" rel="noopener">Open the live globe</a><a href="media/globe.mp4" download="christmas-globe.mp4">Download the video</a></p>
+    <details><summary>Post text</summary><div class="post"><div><h3>LinkedIn</h3><button type="button">Copy</button></div><p>At midnight on December 23, the world started googling Christmas, one country at a time.
+
+We watched 125 countries and territories through the Google Trends API. In 75 of them, the search took off within an hour of local midnight.
+
+We'd love to call it Christmas spirit. But Google had a Christmas doodle up in 82 of the 125, and one click on it runs that same search. It took off in 73 of those 82. Without the doodle, in 2 of 43.
+
+So it may be a button. (A clue, not proof.)
+
+The globe is live until Christmas morning. Link in the first comment.</p></div><div class="post"><div><h3>First comment</h3><button type="button">Copy</button></div><p>https://gabsferreira.github.io/when-christmas-arrives/
+
+It updates every 30 minutes with SearchApi's Google Trends API. Google gives these times in 10-minute steps.
+
+Why the doodle is only a clue: the places that got it also tend to be the ones that celebrate Christmas. In 22 of the 43 without it, no Christmas search was trending at all.</p></div><div class="post"><div><h3>X</h3><button type="button">Copy</button></div><p>At midnight on Dec 23, the world started googling Christmas, one country at a time.
+
+In 75 of 125 places it took off within an hour of local midnight. We'd love to say it's Christmas spirit, but there's a suspicious doodle.
+
+Live until Christmas morning. Link in the reply.</p></div><div class="post"><div><h3>Reply on X</h3><button type="button">Copy</button></div><p>https://gabsferreira.github.io/when-christmas-arrives/</p></div></details>
+  </div>
+</article>
+
+<article id="card">
+  <div class="head"><h2>2. The card</h2><p class="when">Dec 24 in the evening, on LinkedIn, X and Instagram</p></div>
+  <div class="text"><p>We sent "merry christmas to all" to our Google Autocomplete API. The top suggestion finished the line the way "The Night Before Christmas" does: "and to all a good night".</p><p>So we drew a card around it. The other lines are real suggestions too, and the numbers are their places in the list, which starts at 0.</p><p>The post is this image and three lines of text.</p></div>
+  <div class="media"><a href="media/christmas-card.png" target="_blank" rel="noopener"><img src="posters/christmas-card.jpg" width="1080" height="1350" alt="Illustration of a search bar with a face, wearing a Santa hat, under a sign that says North Pole, AK. The search bar reads &quot;merry christmas to all and to all a good night&quot;, with other autocomplete suggestions listed below it. Behind it, a flight ticket with antlers pulls Santa&#x27;s sleigh across the moon."></a></div>
+  <div class="more">
+    <p class="acts"><a href="media/christmas-card.png" download="christmas-card.png">Download the card</a></p>
+    <details><summary>Post text</summary><div class="post"><div><h3>LinkedIn, X and Instagram</h3><button type="button">Copy</button></div><p>We typed "merry christmas to all" into Google Autocomplete.
+
+The top suggestion finished the line.
+
+Merry Christmas to all, and to all a good night.</p></div></details>
+  </div>
+</article>
+
+</main>
+</div>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest&&e.target.closest('.post button'); if(!b)return;
+  var t=b.closest('.post').querySelector('p'),ok=function(){b.textContent='Copied'; setTimeout(function(){b.textContent='Copy'},1600)},
+      sel=function(){var r=document.createRange(); r.selectNodeContents(t); var g=getSelection(); g.removeAllRanges(); g.addRange(r)};
+  if(navigator.clipboard)navigator.clipboard.writeText(t.textContent).then(ok,sel); else sel();
+});
+</script>
+</body>
+</html>
